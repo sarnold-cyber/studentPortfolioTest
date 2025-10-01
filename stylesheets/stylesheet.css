@@ -1,0 +1,73 @@
+/* Styling for basic elements */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #505050;
+}
+
+h2 {
+    color: #cc117e;
+}
+
+.topBar {
+    position: sticky;
+    top: 0;
+}
+
+.topBar, .footer {
+    width: 100%;
+    max-width: none;
+    background-color: rgb(133, 51, 82);
+    padding: 20px;
+}
+
+.contentDiv {
+    max-width: 700px;
+    margin: 30px auto; /*Centers box horizontally */
+    padding: 20px;
+    text-align: left;
+    background-color: #cfcfcf;
+}
+
+
+.subContentDiv {
+    display: flex; 
+    align-items: flex-start; 
+    gap: 20px; 
+    padding: 30px;
+}
+
+.subContentDiv img {
+    border: 4px solid #505050;
+    box-shadow: 0 4px 8px rgba(5, 94, 42, 0.6);
+}
+
+
+.subContentDiv p {
+    margin: 0px 0px 10px 0px;
+}
+
+div p {
+    font-size: .95em;
+    line-height: 1.25;
+    color: #444;
+}
+
+.topBar h1, .footer h1, .footer p {
+    color: #ffffff;
+}
+
+.footer {
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
